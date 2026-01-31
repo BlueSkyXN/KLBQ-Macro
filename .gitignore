@@ -1,0 +1,22 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.tmp
+*.bak
+*.swp
+*~
+.*.swp
+
+# Log Files
+*.log
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.sublime-*
+
+# Logitech G-Hub Cache (if any)
+*.cache
