@@ -7,7 +7,7 @@ UMP45Number=0 --适合角色：红· 明
 JQNumber=0 --适合角色：红· 拉薇
 ZhuanzhuNumber= 0 --适合角色：蓝· 伊薇特
 AK47Number=4 --适合角色：蓝· 米雪儿李
-ELAumber=8 --适合角色：黄· 奥黛丽
+ELANumber=8 --适合角色：黄· 奥黛丽
 
 
 --R6旧模板--
@@ -26,8 +26,8 @@ XI556Number=0--热切
 AUGNumber= 0 -- AUG 2.5
 ALDNumber = 0 --ALD556 2.5斜眼机枪
 WMMNumber = 0--m762 --EVO转角消炎
-WMWumber = 0--K1A
-Q552umber=0 --QI552  --热切垂直消炎
+WMWNumber = 0--K1A
+Q552Number=0 --QI552  --热切垂直消炎
 MK17Number= 0--MK172.5
 SPSMGNumber= 0--电盾副武器
 T95Number= 0--T95
